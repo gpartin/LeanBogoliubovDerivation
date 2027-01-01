@@ -18,6 +18,7 @@ public import LeanBogoliubovDerivation
 #print axioms C19Bogoliubov.persistent_periodic_pair
 #print axioms C19Bogoliubov.two_matter_sound_speeds
 #print axioms C19Bogoliubov.critical_density_unique
+#print axioms C19Bogoliubov.critical_density_exists_unique
 #print axioms C19Bogoliubov.critical_acoustic_exact
 #print axioms C19Bogoliubov.critical_acoustic_zero
 #print axioms C19Bogoliubov.critical_rate_tendsto
