@@ -1,0 +1,96 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,array,xcolor,graphicx,hyperref}
+\definecolor{labblue}{HTML}{214761}
+\definecolor{labteal}{HTML}{2D6F73}
+\hypersetup{colorlinks=true,linkcolor=labblue,citecolor=labteal,urlcolor=labteal}
+\setlength{\emergencystretch}{4em}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\draft}{\begin{center}\color{labteal}\fbox{\textbf{PREPRINT --- LeanPool accepted; not peer reviewed}}\end{center}}
+
+\hypersetup{pdftitle={Collective Density Waves and a Bogoliubov-Type Dispersion on a Reciprocal Cubic Lattice},pdfauthor={Greg D. Partin}}
+\title{\textbf{Collective Density Waves and a Bogoliubov-Type Dispersion on a Reciprocal Cubic Lattice}\\[4pt]\large Two native acoustic branches and a resolved near-threshold limit in Lean 4}
+\author{Greg D. Partin\\Emergent Physics Lab, Los Angeles, California, USA\\
+\href{https://orcid.org/0009-0004-0327-6528}{ORCID 0009-0004-0327-6528}}
+\date{December 31, 2026}
+\begin{document}
+\maketitle
+\draft
+\begin{abstract}
+The occupied reciprocal cubic-lattice update supports two distinct density-visible acoustic branches on one fixed periodic preparation. Both live field variations follow the same exact occupied history, and their long-wave phase speeds have disjoint certified enclosures. A different family approaches the unique homogeneous radial restoring threshold while spatial pitch is refined. With each fixed positive resolved axis wave number, exact native modal roots persist and the principal centered phase readout converges to a positive quadratic-plus-quartic dispersion. This is a controlled joint scaling of prepared periodic first variations, not a finite-spacing identity, an arbitrary-direction or nonlinear continuum limit, or a physical many-body calibration. The exact public owner build and audit passed, and the scoped formalization was accepted into LeanPool in PR 1810. This is not physics journal peer review or empirical validation.
+\end{abstract}
+\noindent\textbf{Keywords:} Bogoliubov dispersion; density waves; acoustic modes; occupied background; critical scaling; Lean 4.
+\section{Native model and scope}
+We use the unchanged reciprocal two-field cubic lattice action, with $\Psi_i,\chi_i\in\C^3$, six face neighbors of weight 2 and twelve edge neighbors of weight 1. For the set $D$ of these 18 nonzero offsets, write
+\begin{align*}
+(\mathcal L f)_i&=\sum_{v\in D}w_v(f_i-f_{i+v}),&
+\rho_{\Psi,i}&=\norm{\Psi_i}^2,\quad \rho_{\chi,i}=\norm{\chi_i}^2,\\
+W_i&=\chi_i\times\Psi_i,&G_i&=(\mathcal L W)_i,\quad H_i=(\mathcal L\chi)_i .
+\end{align*}
+In native units, with vacuum magnitude 19 and equal kinetic weights, the accelerations are
+\begin{align*}
+ A_{\Psi,i}&=-(\rho_{\Psi,i}+\rho_{\chi,i})\Psi_i
+ -\frac{2}{19^2}G_i\times\overline{\chi_i},\\
+ A_{\chi,i}&=-\left[\rho_{\Psi,i}+\frac{3(\rho_{\chi,i}-361)^5}{19^8}\right]\chi_i
+ -\frac{2}{19^2}\overline{\Psi_i}\times G_i-2H_i.
+\end{align*}
+The centered native update is $q_{n+2}=2q_{n+1}-q_n+h^2 A(q_{n+1})$ for either field. Each result below works in its own explicitly prepared sector of this update, not in arbitrary solutions of the nonlinear action. The formalization is a calculation inside a proposed model; no empirical validation of the model follows.
+
+\section{Two live density-visible acoustic branches}
+The fixed occupied preparation has squared regulator magnitude \(b=144\), so its regulator magnitude is 12. Matter occupancy follows the bare regulator balance \(a=3(361-b)^5/19^8\). The exact occupied history and its two perturbed fields use the centered reciprocal action. The mathematical witness is a first variation of exact histories: the matter-density variation is a derivative of actual onsite matter population, and the regulator amplitude variation is nonzero at launch. These are separate observables from probabilities.
+
+The coupled determinant retains the four radial/angular variation coordinates. The theorem \code{two\_matter\_sound\_speeds} constructs two isolated slope values \(s_1,s_2\) and live roots on all sufficiently refined periodic boxes. With actual pitch \(p_n\) and positive principal centered measured frequencies \(\omega_{j,n}\), the ratios satisfy
+\[
+ \frac{\omega_{j,n}}{p_n}\to \sqrt{6s_j},
+\]
+with exact disjoint enclosures
+\[
+ 0.619<\sqrt{6s_1}<0.625,\qquad
+ 3.862<\sqrt{6s_2}<3.863 .
+\]
+These are native phase-speed intervals, not measured SI sound speeds. The prepared slow and fast branches each have a matter-density witness and live regulator amplitude response.
+
+\section{Different preparation: approaching the radial threshold}
+The near-threshold dispersion result uses a different family. The bare well slope is \(w(b)=15(361-b)^4/19^8\). The admissible homogeneous radial restoring determinant vanishes uniquely when \(w(b_*)=1\), giving
+\[
+ b_* =361-(19^8/15)^{1/4}.
+\]
+For a fixed resolved axis wave number \(\xi>0\), define \(t_n=(p_n/\xi)^2\) and prepare \(b_n=b_*-t_n\). This approaches from the restoring side. The rescaled native symbol is \(k_n/t_n=6\xi^2\operatorname{sinc}^2(p_n/2)\), so it tends to \(K=6\xi^2\).
+
+Writing the exact centered temporal determinant parameter as \(d=-t^2KS\), the rescaled determinant selects the limiting slow slope
+\[
+ S=A+B K ,
+\]
+where \(A=\mathrm{soundCoefficient}\) and \(B=\mathrm{quantumCoefficient}\) are the source-defined positive coefficients. The root-selection proof obtains actual native determinant roots for sufficiently fine boxes, rather than prescribing the limiting slope to the evolution. The positive principal phase is recovered from the centered multiplier.
+
+\section{Resolved Bogoliubov-type readout}
+The theorem \code{bogoliubov\_live\_limit} simultaneously relates pitch to refinement, supplies a live density-visible mode on the same prepared periodic history at sufficiently high refinement, fixes the exact principal phase readout, and establishes
+\[
+ \Omega_n^2\to 6A\xi^2+36B\xi^4,\qquad A>0,\ B>0.
+\]
+The coefficients follow the coupled matter and regulator rows. The quadratic-plus-quartic functional form is the familiar Bogoliubov comparison for collective wave dispersion \cite{comparison}. The exact result is a joint threshold and pitch refinement, one fixed positive \(\xi\) at a time. It is not a claim that the fixed \(b=144\) branch has this same quartic limit.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.76\linewidth]{Bogoliubov-illustration.png}
+\caption{Certified disjoint phase-speed intervals on the fixed occupied orbit. The schematic separate threshold preparation has the quadratic-plus-quartic dispersion; it is a different mathematical limit. No measured sound speeds are shown.}
+\end{figure}
+\section{Scope}
+There is no external length or clock calibration, finite-amplitude stability, many-body quantum identification, arbitrary directional uniformity, or general nonlinear continuum convergence supplied by the theorem. The distinction between a fixed occupied preparation and the separate near-threshold joint scaling is essential.
+
+\section{Formal source and reproducibility}
+The exact public owner proof is \href{https://github.com/gpartin/LeanBogoliubovDerivation/tree/92c525e45e69126e4d8414e03929a07512984bc1}{revision 92c525e45e69126e4d8414e03929a07512984bc1}. Its \href{https://github.com/gpartin/LeanBogoliubovDerivation/actions/runs/53066163960/job/164322555449}{hosted proof workflow} passed. The pinned source includes scope, dependencies, build, and declaration audit instructions. The accepted LeanPool port is \href{https://github.com/LeanPool/lean-pool/tree/192c9805bb3d30ad9041fcb54e2734de8dfc7e08/LeanPool/C19Bogoliubov}{the immutable merged source} (\href{https://github.com/LeanPool/lean-pool/pull/1810}{PR 1810}). The conditional uniqueness theorem assumes an admissible background; the separate critical background theorem proves the stated density admissible. The owner also verifies their combined existence-and-uniqueness witness. This is formal mathematical verification, not physics journal peer review or experimental confirmation.
+\section*{Declarations}
+AI assistance: ChatGPT and Codex assisted with drafting and formalization. This manuscript and original illustration are licensed CC BY-NC-ND 4.0; the existing software license remains unchanged.
+\begin{thebibliography}{9}
+\bibitem{comparison} Y. Castin, Bose-Einstein Condensates in Atomic Gases: Simple Theoretical Results, Section 6.2.1, Eq. (261), Les Houches lecture notes. \href{https://arxiv.org/pdf/cond-mat/0105058v1#page=74}{Lecture notes}. The square supplies the quadratic-plus-quartic comparison form.
+\bibitem{native} Greg D. Partin, \href{https://github.com/gpartin/LeanBogoliubovDerivation/tree/92c525e45e69126e4d8414e03929a07512984bc1}{exact owner-verified public proof revision}, 2026.
+\end{thebibliography}
+\end{document}

@@ -8,8 +8,9 @@ density-visible acoustic branches. Both fields evolve on the same exact
 background. Their long-wave phase speeds are enclosed by (0.619, 0.625)
 and (3.862, 3.863) in native units.
 
-A second preparation approaches the unique zero of the homogeneous radial
-restoring determinant. Refinement approaches this state while holding a
+A second preparation approaches the unique admissible zero of the homogeneous radial
+restoring determinant. The explicit critical density is admissible; the owner theorem
+`critical_density_exists_unique` verifies existence and conditional uniqueness together. Refinement approaches this state while holding a
 resolved axis wave number fixed. Along the slow branch, the squared
 frequency measured from the actual step phase converges to
 
@@ -21,6 +22,7 @@ in the joint near-threshold scaling. It concerns first variations on
 prepared periodic histories and uses dimensionless carrier and lattice
 phase units.
 
+- [Accepted LeanPool port, PR #1810](https://github.com/LeanPool/lean-pool/pull/1810)
 - [Exact action, stages, and red-team notes](DERIVATION.md)
 - [Two density-visible sound speeds](LeanBogoliubovDerivation/PhaseSpeed.lean)
 - [The restoring threshold and coefficients](LeanBogoliubovDerivation/CriticalBackground.lean)
@@ -29,3 +31,5 @@ phase units.
 Run `python verify.py` to build the pinned project and audit the proof
 handoffs. In C19Workspace use its cache preflight and pass
 `--packages=.lake/package-overrides.json` to the verifier.
+
+[Published preprint (DOI 10.5281/zenodo.25855766)](https://doi.org/10.5281/zenodo.25855766) and [immutable manuscript archive](paper/README.md).

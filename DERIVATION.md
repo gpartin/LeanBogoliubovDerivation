@@ -2,7 +2,8 @@
 
 ## Dependencies and discovery
 
-C19Core at `c4cc12f3c6b4e99cc7c6a2ce7bc9d0134d7729b7` supplies the exact
+The current pinned Lean 4.37.0 C19Core revision
+`0604380407f4bf6806e378802ae226bcc0826383` supplies the exact
 canonical FlatV37 action and synchronous centered rule. The v40.5 framework
 specification and lock have SHA-256
 `57b5efb0c7a2121d3c7c0f8bdf1db5f8d5d82b0e47b166c90dded42c4a61cb33` and
@@ -22,7 +23,7 @@ have weight 1 each. Both complex triplets advance synchronously by the
 canonical centered update. The invariant polarization is applied to the
 prepared history; no force or register is added to the action.
 
-LeanJeansDerivation at `2e951cf3c679f26bfd233023913093be4ff5c7f7`
+The current pinned LeanJeansDerivation at `b413e9e6c3c2df8d5cc97e73b3f4f234c4de4c3f`
 supplies the general `exact_history`, `determinant`, `modal_rows_of_det`,
 `exact_history_derivative`, `exact_density_response`, and `axis_ripple_mode`.
 The selected Jeans background and its joint near-vacuum limit do not enter
@@ -60,7 +61,7 @@ A fixed externally calibrated physical-scale claim requires a separate
 proof.
 
 The continuum comparator is Yvan Castin's
-[Bogoliubov spectrum in a uniform Bose gas, Section 6.2.1, Eq. (261)](https://arxiv.org/pdf/cond-mat/0105058#page=74). The square of this expression gives the quadratic-plus-quartic target form.
+[Bogoliubov spectrum in a uniform Bose gas, Section 6.2.1, Eq. (261)](https://arxiv.org/pdf/cond-mat/0105058v1#page=74). Its square gives the quadratic-plus-quartic comparison form for the separately derived lattice squared-frequency limit.
 
 ## How the dispersion emerges
 
@@ -71,7 +72,10 @@ their phase-speed intervals are disjoint.
 
 The limiting Bogoliubov curve uses a different family of preparations.
 Write `b = |χ|²`. The bare well slope equals one at the unique admissible
-radial degeneracy `b* = 361 − (19⁸/15)^(1/4)`. For each fixed resolved
+radial degeneracy `b* = 361 − (19⁸/15)^(1/4)`. The statement
+`critical_density_unique` assumes `Background b`; `critical_background`
+separately proves the explicit critical density admissible. The owner also
+verifies the combined `critical_density_exists_unique` theorem. For each fixed resolved
 axis wave number `ξ > 0`, set `t = (pitch/ξ)²` and prepare `b = b* − t`.
 With native spatial symbol `k = t K` and centered temporal parameter
 `d = −t² K S`, divide the exact determinant by `k² t`. Its limit is affine
