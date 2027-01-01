@@ -102,6 +102,16 @@ theorem critical_density_unique {b : ℝ} (hb : Background b) :
   · rintro rfl
     rw [radial_rest_identity, critical_well_slope, sub_self, mul_zero]
 
+/-- The explicit critical density is admissible, has vanishing radial restoring determinant,
+and is the only admissible zero. -/
+theorem critical_density_exists_unique :
+    Background (criticalDensity 0) ∧ radialRest (criticalDensity 0) = 0 ∧
+      ∀ {b : ℝ}, Background b → (radialRest b = 0 ↔ b = criticalDensity 0) := by
+  refine ⟨critical_background, ?_, ?_⟩
+  · exact (critical_density_unique critical_background).mpr rfl
+  · intro b hb
+    exact critical_density_unique hb
+
 theorem background_near_critical : ∀ᶠ t in 𝓝 (0:ℝ), Background (criticalDensity t) := by
   have hb : Tendsto criticalDensity (𝓝 0) (𝓝 (criticalDensity 0)) :=
     critical_density_continuous.continuousAt

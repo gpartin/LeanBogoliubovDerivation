@@ -60,7 +60,7 @@ A fixed externally calibrated physical-scale claim requires a separate
 proof.
 
 The continuum comparator is Yvan Castin's
-[Bogoliubov spectrum in a uniform Bose gas](https://www.phys.ens.fr/sites/default/files/2024-02/Y_Castin_Houches_1999.pdf#page=74).
+[Bogoliubov spectrum in a uniform Bose gas, Section 6.2.1, Eq. (261)](https://arxiv.org/pdf/cond-mat/0105058#page=74). The square of this expression gives the quadratic-plus-quartic target form.
 
 ## How the dispersion emerges
 
