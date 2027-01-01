@@ -1,0 +1,16 @@
+{
+  "id": 25855766,
+  "doi": "10.5281/zenodo.25855766",
+  "title": "Collective Density Waves and a Bogoliubov-Type Dispersion on a Reciprocal Cubic Lattice: Two native acoustic branches and a resolved near-threshold limit in Lean 4",
+  "repo": "LeanBogoliubovDerivation",
+  "files": {
+    "Bogoliubov-v1.pdf": "92097ed8575c5a784fe1478b93ef6ada",
+    "Bogoliubov-v1.tex": "36954574ac441f63e1d8abbc6f2d9f1c",
+    "Bogoliubov-illustration.png": "b02a1502df2c6caf4f19918ae313af5e"
+  },
+  "url": "https://doi.org/10.5281/zenodo.25855766",
+  "state": "verified_public",
+  "conceptdoi": "10.5281/zenodo.25855765",
+  "license": "cc-by-nc-nd-4.0",
+  "version": "1.0"
+}

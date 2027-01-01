@@ -31,3 +31,5 @@ phase units.
 Run `python verify.py` to build the pinned project and audit the proof
 handoffs. In C19Workspace use its cache preflight and pass
 `--packages=.lake/package-overrides.json` to the verifier.
+
+[Published preprint (DOI 10.5281/zenodo.25855766)](https://doi.org/10.5281/zenodo.25855766) and [immutable manuscript archive](paper/README.md).
